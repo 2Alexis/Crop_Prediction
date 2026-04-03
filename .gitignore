@@ -1,0 +1,19 @@
+# Ignorer les données brutes (trop lourdes ou sensibles)
+data/raw/
+data/cleaned/
+
+# Environnements Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+.venv/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
